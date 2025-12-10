@@ -1,0 +1,7 @@
+# Ignore CSV files
+*.csv
+
+# Ignore model files
+*.model
+*.pkl
+*.pt
