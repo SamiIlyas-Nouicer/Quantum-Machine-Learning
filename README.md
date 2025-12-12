@@ -53,7 +53,7 @@ The application will open in your default web browser, allowing you to:
 - Test pre-trained models on sample data
 - View performance metrics and visualizations
 
-## Technologies Used
+## Packages Used
 
 - **Qiskit** - Quantum computing framework
 - **Streamlit** - Web application framework
